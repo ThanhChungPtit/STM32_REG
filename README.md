@@ -31,8 +31,8 @@ Toàn bộ driver (RCC, GPIO, Timer, I2C, OLED...) đều tự viết bằng cá
 | Thiết bị | Ghi chú |
 |---|---|
 | STM32F103C8T6 (Blue Pill) | Xung nhịp hệ thống 64 MHz |
-| Cảm biến ánh sáng (analog) | Chân ADC: _điền chân_ |
-| Cảm biến mưa (analog) | Chân ADC: _điền chân_ |
+| Cảm biến ánh sáng (analog) | Chân ADC: PA0 |
+| Cảm biến mưa (analog) | Chân ADC: PA1 |
 | OLED (I2C) | SCL: PB6, SDA: PB7 |
 
 ---
