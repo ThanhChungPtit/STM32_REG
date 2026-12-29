@@ -1,3 +1,0 @@
-../Src/GPIO.c:2:6:GPIO_Config	14
-../Src/GPIO.c:54:6:GPIO_WritePin	2
-../Src/GPIO.c:62:9:GPIO_ReadPin	1

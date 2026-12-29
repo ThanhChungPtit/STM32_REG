@@ -1,5 +1,0 @@
-../Src/ADC.c:4:6:ADC01_Init	16	static
-../Src/ADC.c:25:10:ADC01_Read	4	static
-../Src/ADC.c:31:6:ADC02_Init	16	static
-../Src/ADC.c:51:10:ADC02_Read	4	static
-../Src/ADC.c:57:6:ADC01_Init_MultiChannel	24	static

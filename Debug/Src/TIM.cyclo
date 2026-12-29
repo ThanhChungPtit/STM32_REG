@@ -1,7 +1,0 @@
-../Src/TIM.c:10:6:TIM_Init	1
-../Src/TIM.c:21:6:TIM_InitTick	1
-../Src/TIM.c:27:13:delay_ticks	3
-../Src/TIM.c:43:6:Delay_ms	1
-../Src/TIM.c:44:6:Delay_us	1
-../Src/TIM.c:47:6:PWM_Init	6
-../Src/TIM.c:74:6:Set_Duty	6

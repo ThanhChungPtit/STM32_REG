@@ -1,3 +1,0 @@
-../Src/LoRa.c:23:12:wait_aux	4
-../Src/LoRa.c:33:5:LoRa_Init	5
-../Src/LoRa.c:69:5:LoRa_SendSensor	3
