@@ -1,0 +1,7 @@
+../Src/TIM.c:10:6:TIM_Init	16	static
+../Src/TIM.c:21:6:TIM_InitTick	16	static
+../Src/TIM.c:27:13:delay_ticks	24	static
+../Src/TIM.c:43:6:Delay_ms	16	static
+../Src/TIM.c:44:6:Delay_us	16	static
+../Src/TIM.c:47:6:PWM_Init	24	static
+../Src/TIM.c:74:6:Set_Duty	24	static

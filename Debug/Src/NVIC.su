@@ -1,0 +1,3 @@
+../Src/NVIC.c:5:13:set_priority	24	static
+../Src/NVIC.c:11:6:NVIC_Enable	16	static
+../Src/NVIC.c:22:6:NVIC_Disable	16	static

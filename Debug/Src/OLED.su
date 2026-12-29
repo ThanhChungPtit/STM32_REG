@@ -1,0 +1,14 @@
+../Src/OLED.c:14:12:OLED_Write	24	static
+../Src/OLED.c:28:13:OLED_WriteCommand	16	static
+../Src/OLED.c:35:6:OLED_Init	8	static
+../Src/OLED.c:66:6:OLED_Update	8	static
+../Src/OLED.c:76:6:OLED_ClearBuffer	16	static
+../Src/OLED.c:81:6:OLED_Clear	8	static
+../Src/OLED.c:89:6:OLED_DrawPixel	16	static
+../Src/OLED.c:97:6:OLED_DrawLine	48	static
+../Src/OLED.c:112:6:OLED_DrawRectangle	32	static
+../Src/OLED.c:120:6:OLED_DrawCircle	40	static
+../Src/OLED.c:141:6:OLED_SetCursor	16	static
+../Src/OLED.c:147:6:OLED_PutChar	24	static
+../Src/OLED.c:165:6:OLED_PutString	16	static
+../Src/OLED.c:172:6:OLED_DrawSmiley	16	static

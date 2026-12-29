@@ -1,0 +1,3 @@
+../Src/DHT.c:14:6:DHT_Init	1
+../Src/DHT.c:20:12:wait_level	3
+../Src/DHT.c:29:5:DHT_Read	13

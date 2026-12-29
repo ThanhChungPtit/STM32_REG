@@ -1,0 +1,9 @@
+../Src/I2C.c:16:6:I2C_Init	1
+../Src/I2C.c:23:6:I2C_Start	2
+../Src/I2C.c:27:6:I2C_Stop	1
+../Src/I2C.c:30:5:I2C_SendAddress	3
+../Src/I2C.c:44:6:I2C_ClearADDR	1
+../Src/I2C.c:49:6:I2C_WriteByte	3
+../Src/I2C.c:54:9:I2C_ReadByte	2
+../Src/I2C.c:66:5:I2C_WriteReg	2
+../Src/I2C.c:78:5:I2C_ReadReg	3

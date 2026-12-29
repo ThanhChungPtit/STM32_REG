@@ -1,0 +1,3 @@
+../Src/LoRa.c:23:12:wait_aux	16	static
+../Src/LoRa.c:33:5:LoRa_Init	24	static
+../Src/LoRa.c:69:5:LoRa_SendSensor	48	static

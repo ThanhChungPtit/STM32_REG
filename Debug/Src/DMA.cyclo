@@ -1,0 +1,2 @@
+../Src/DMA.c:4:6:DMA1_Ch1_ADC1_Init	1
+../Src/DMA.c:28:6:DMA1_Ch5_USART1_RX_Init	1
